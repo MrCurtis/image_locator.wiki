@@ -52,16 +52,19 @@
 3.2.1. Side-by-side show:
 - the flight pictures or video with video controls (Play/Pause, Forward/Rewind and progress bar)
 - map showing relief needs layer pins and reconnoissance flight path
+![Side-by-side landscape screen layout](http://image.slidesharecdn.com/airtriage-builtathack4good0-140210102738-phpapp02/95/slide-16-1024.jpg)
 
-3.2.2. Clicking on the video (or touching on a tablet) pauses the video and allows the operator to select one or more of these needs:
-- food
-- medical
-- shelter
+3.2.2. Clicking on the video (or touching on a tablet) pauses the video and allows the operator to select one or more of these needs, each marked with different colour pins:
 - water
-- rescue
+- food
+- shelter
+- medical
+- protection
 
 3.2.3. Additional textual information can be noted before saving the pin.
 
+3.2.4. Clicking on a pin on the map pops-up a description of the relief needs at that location.
+![Pop-up summary of a clicked map pin](http://image.slidesharecdn.com/airtriage-builtathack4good0-140210102738-phpapp02/95/slide-19-1024.jpg)
 
 ### 3.3. Automatic update of the aerial imagery map layer
 
