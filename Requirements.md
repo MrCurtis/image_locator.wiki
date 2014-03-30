@@ -67,4 +67,4 @@
 ![Pop-up summary of a clicked map pin](http://image.slidesharecdn.com/airtriage-builtathack4good0-140210102738-phpapp02/95/slide-19-1024.jpg)
 
 ### 3.3. Automatic update of the aerial imagery map layer
-
+![Drone image stitching of Tacloban manually took several days](http://image.slidesharecdn.com/airtriage-builtathack4good0-140210102738-phpapp02/95/slide-21-1024.jpg)
