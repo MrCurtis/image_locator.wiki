@@ -5,7 +5,7 @@
 - consolidates information in a [Geographic Information System](http://www.qgis.org/en/docs/gentle_gis_introduction/index.html) that can be shared by multiple users on a LAN or wider area network with or without Internet connection
 - automatically archives video and associated geographical information from drones or helicopter flights
 - allows rapid triage of video from drones or helicopter flights pinpointing urgency of relief needs
-- automatically turns video into an up-to-date aerial-view map layer
+- automatically mosaics video into an up-to-date aerial-view map layer
 
 ## 2. Architecture overview
 
@@ -21,9 +21,9 @@
 
 3.0.1. A reliable GIS database shall be selected that:
 
-3.0.1.1. can work with an Open Street Map layer
+3.0.1.1. - can work with an Open Street Map layer
 
-3.0.1.2. can maintain a layer of satellite, drone, helicopter and other aerial imagery
+3.0.1.2. - can maintain a layer of satellite, drone, helicopter and other aerial imagery
 
 
 
@@ -37,15 +37,15 @@
 
 3.1.4. Allow the user to input the following metadata:
 
-3.1.4.1. a time offset between the Ardrino clock and the camera clock
+3.1.4.1. - a time offset between the Ardrino clock and the camera clock
 
-> 3.1.4.1.1. the time offset is best determined by finding the drone's take-off point in the AdruPilot flight data and the video frames and comparing those timestamps. The application should assist the operator finding that point in the video frames and then calculate the offset for the operator.
+> 3.1.4.1.1. (the time offset is best determined by finding the drone's take-off point in the AdruPilot flight data and the video frames and comparing those timestamps. The application should assist the operator finding that point in the video frames and then calculate the offset for the operator.)
 
-> 3.1.4.2. the angle from nadir that the camera points
+> 3.1.4.2. - the angle from nadir that the camera points
 
-> 3.1.4.3. the heading that the camera points
+> 3.1.4.3. - the heading that the camera points
 
-> 3.1.4.4. the camera lens type (eg GoPro Hero3 fish-eye).
+> 3.1.4.4. - the camera lens type (eg GoPro Hero3 fish-eye).
 
 ### 3.2. Air Triage a reconnoissance flight
 
@@ -67,4 +67,8 @@
 ![Pop-up summary of a clicked map pin](http://image.slidesharecdn.com/airtriage-builtathack4good0-140210102738-phpapp02/95/slide-19-1024.jpg)
 
 ### 3.3. Automatic update of the aerial imagery map layer
+
+[Mosaicing](http://www.vips.ecs.soton.ac.uk/index.php?title=Mosaicing_Digital_Images) aerial images onto map layer tiles is an intensive process, for example this part of Tacloban took a person several days to mosaic together after the 2012 hurricane:
 ![Drone image stitching of Tacloban manually took several days](http://image.slidesharecdn.com/airtriage-builtathack4good0-140210102738-phpapp02/95/slide-21-1024.jpg)
+
+3.3.1. Automatically, or with minimum necessary human assistance, [mosaic photos and video frames](http://www.cse.ust.hk/~cstws/research/641D/mosaic/) onto an aerial-view map layer tiles in the GIS.
