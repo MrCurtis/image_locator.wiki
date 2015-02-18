@@ -5,7 +5,7 @@
 - consolidates information in a [Geographic Information System](http://www.qgis.org/en/docs/gentle_gis_introduction/index.html) that can be shared by multiple users on a LAN or wider area network with or without Internet connection
 - automatically archives video and associated geographical information from drones or helicopter flights
 - allows rapid triage of video from drones or helicopter flights pinpointing urgency of relief needs
-- automatically mosaics video into an up-to-date aerial-view map layer
+- automatically [mosaics](http://gis.stackexchange.com/questions/79403/are-there-any-open-source-tools-for-the-processing-of-uav-images) video into an up-to-date aerial-view map layer
 
 ## 2. Architecture overview
 
@@ -39,7 +39,7 @@
 
 3.1.4.1. - a time offset between the Ardrino clock and the camera clock
 
-> 3.1.4.1.1. (the time offset is best determined by finding the drone's take-off point in the AdruPilot flight data and the video frames and comparing those timestamps. The application should assist the operator finding that point in the video frames and then calculate the offset for the operator.)
+> 3.1.4.1.1. (The time offset is best determined by finding the drone's take-off point in the AdruPilot flight data and the video frames and comparing those timestamps. The application should assist the operator finding that point in the video frames and then calculate the offset for the operator.)
 
 > 3.1.4.2. - the angle from nadir that the camera points
 
